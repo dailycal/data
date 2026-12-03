@@ -8,7 +8,7 @@
 /about /team 301
 /about/ /team 301
 
-# Pages the old site served from static/
+# Generic article redirects
 /2026-09-3-ai /article/2026-09-03-ai 301
 /2026-09-3-ai/ /article/2026-09-03-ai 301
 /map-clean /article/2026-01-23-too-sexy 301
@@ -19,6 +19,8 @@
 /election-2026/index.html /interactive/election-2026/ 301
 /election-2026/broadcast.html /interactive/election-2026/broadcast 301
 /endorsementweb /article/2026-11-02-endorsementweb 301
+/article/12-3-26-asuctaxfilings /article/2026-12-03-asuc-finance 301
+/article/12-3-26-asuctaxfilings/ /article/2026-12-03-asuc-finance 301
 
 # Every article the old site had, at /<file name>/: to its page here, or to where its card links
 # (its story on projects.dailycal.org, or an interactive)
